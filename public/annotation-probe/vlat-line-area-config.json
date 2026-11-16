@@ -934,7 +934,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-line-value",
-                      "graph-line-value"
+                      "graph-line-value",
+                      "tlx-line-value"
                     ]
                   },
                   {
@@ -942,7 +943,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-line-extremum",
-                      "graph-line-extremum"
+                      "graph-line-extremum",
+                      "tlx-line-extremum"
                     ]
                   },
                   {
@@ -950,7 +952,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-line-range",
-                      "graph-line-range"
+                      "graph-line-range",
+                      "tlx-line-range"
                     ]
                   },
                   {
@@ -958,7 +961,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-line-trends",
-                      "graph-line-trends"
+                      "graph-line-trends",
+                      "tlx-line-trends"
                     ]
                   },
                   {
@@ -966,7 +970,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-line-comparisons",
-                      "graph-line-comparisons"
+                      "graph-line-comparisons",
+                      "tlx-line-comparisons"
                     ]
                   }
                 ]
@@ -987,7 +992,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-area-value",
-                      "graph-area-value"
+                      "graph-area-value",
+                      "tlx-area-value"
                     ]
                   },
                   {
@@ -995,7 +1001,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-area-extremum",
-                      "graph-area-extremum"
+                      "graph-area-extremum",
+                      "tlx-area-extremum"
                     ]
                   },
                   {
@@ -1003,7 +1010,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-area-range",
-                      "graph-area-range"
+                      "graph-area-range",
+                      "tlx-area-range"
                     ]
                   },
                   {
@@ -1011,7 +1019,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-area-trends",
-                      "graph-area-trends"
+                      "graph-area-trends",
+                      "tlx-area-trends"
                     ]
                   }
                 ]
@@ -1032,7 +1041,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-stackarea-value-absolute",
-                      "graph-stackarea-value-absolute"
+                      "graph-stackarea-value-absolute",
+                      "tlx-stackarea-value-absolute"
                     ]
                   },
                   {
@@ -1040,7 +1050,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-stackarea-value-relative",
-                      "graph-stackarea-value-relative"
+                      "graph-stackarea-value-relative",
+                      "tlx-stackarea-value-relative"
                     ]
                   },
                   {
@@ -1048,7 +1059,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-stackarea-extremum",
-                      "graph-stackarea-extremum"
+                      "graph-stackarea-extremum",
+                      "tlx-stackarea-extremum"
                     ]
                   },
                   {
@@ -1056,7 +1068,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-stackarea-trends",
-                      "graph-stackarea-trends"
+                      "graph-stackarea-trends",
+                      "tlx-stackarea-trends"
                     ]
                   },
                   {
@@ -1064,7 +1077,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-stackarea-comparisons",
-                      "graph-stackarea-comparisons"
+                      "graph-stackarea-comparisons",
+                      "tlx-stackarea-comparisons"
                     ]
                   },
                   {
@@ -1072,7 +1086,8 @@
                     "order": "fixed",
                     "components": [
                       "fixation-stackarea-comparisons-relative",
-                      "graph-stackarea-comparisons-relative"
+                      "graph-stackarea-comparisons-relative",
+                      "tlx-stackarea-comparisons-relative"
                     ]
                   }
                 ]

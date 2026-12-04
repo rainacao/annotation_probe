@@ -50,6 +50,8 @@ interface ExcalidrawTrialParameters {
 }
 
 const RESPONSE_ID = 'drawing';
+/** The graph's vertical centre, measured from the sidebar's top; annotation.css centres the sidebar's question on it. */
+const GRAPH_CENTRE_VAR = '--annotation-graph-centre';
 const STROKE_COLOR = '#111111';
 const STROKE_WIDTH = DRAWING_WIDTHS.m;
 const ANNOTATION_MARGIN_PX = 24;
@@ -190,6 +192,12 @@ export default function ExcalidrawTrial({
       backdrop.style.height = `${Math.min(stageBounds.height, imageRect[1] + imageRect[3] + ANNOTATION_MARGIN_PX) - top}px`;
       backdrop.style.visibility = 'visible';
     }
+    // The sidebar centres the question on this point, so it sits beside the graph (annotation.css).
+    const sidebar = document.querySelector('.sidebar');
+    if (sidebar) {
+      const offset = imageBounds.top + imageBounds.height / 2 - sidebar.getBoundingClientRect().top;
+      document.documentElement.style.setProperty(GRAPH_CENTRE_VAR, `${roundPx(offset)}px`);
+    }
     setLayout((previous) => (
       previous && sameRect(previous.image, imageRect) && sameRect(previous.stage, stageRect)
         ? previous
@@ -201,7 +209,10 @@ export default function ExcalidrawTrial({
     if (stageRef.current) observer.observe(stageRef.current);
     if (imageRef.current) observer.observe(imageRef.current);
     measure();
-    return () => observer.disconnect();
+    return () => {
+      observer.disconnect();
+      document.documentElement.style.removeProperty(GRAPH_CENTRE_VAR);
+    };
   }, [measure]);
 
   // Participant view: keep marks registered to the graph when the layout first settles or changes (resize, rotation).

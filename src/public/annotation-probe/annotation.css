@@ -17,6 +17,8 @@
 }
 
 .annotation-controls {
+  /* Keep the tool buttons on the right, where they sat beside the old drawing hint. */
+  justify-content: flex-end;
   flex-wrap: wrap;
   color: var(--mantine-color-dimmed);
   font-size: var(--mantine-font-size-sm);
@@ -125,4 +127,19 @@
   width: 4px;
   height: 100%;
   transform: translateX(-50%);
+}
+
+/*
+ * Drawing trials: centre the sidebar's question, options, and Next button on the graph's vertical centre.
+ * ExcalidrawTrial sets --annotation-graph-centre (graph centre minus sidebar top). The sidebar becomes
+ * twice that tall and centres its content, so the content's middle lines up with the graph's. `safe`
+ * keeps a question taller than that box starting at the top instead of being pushed up off screen.
+ * The sidebar keeps its width, so the graph (and the fixation cross placed from it) does not move.
+ */
+body:has(.excalidraw-layer) .sidebar {
+  display: flex !important;
+  flex-direction: column;
+  justify-content: safe center;
+  align-self: flex-start;
+  height: calc(2 * var(--annotation-graph-centre));
 }

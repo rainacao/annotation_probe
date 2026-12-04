@@ -84,7 +84,7 @@
         {
           "id": "mental-demand",
           "type": "slider",
-          "prompt": "Mental Demand: How mentally demanding was the task?",
+          "prompt": "Mental Demand: How much mental and perceptual activity was required? ",
           "location": "belowStimulus",
           "required": true,
           "tlxStyle": true,
@@ -126,7 +126,7 @@
         {
           "id": "temporal-demand",
           "type": "slider",
-          "prompt": "Temporal Demand: How hurried or rushed was the pace of the task?",
+          "prompt": "Temporal Demand: How much time pressure did you feel?",
           "location": "belowStimulus",
           "required": true,
           "tlxStyle": true,
@@ -147,7 +147,7 @@
         {
           "id": "performance",
           "type": "slider",
-          "prompt": "Performance: How successful were you in accomplishing what you were asked to do?",
+          "prompt": "Performance: How successful were you in accomplishing the goals of the task?",
           "location": "belowStimulus",
           "required": true,
           "tlxStyle": true,
